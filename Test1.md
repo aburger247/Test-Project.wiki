@@ -9,7 +9,7 @@ This queue is sorted from oldest created to newest created, and is to be worked 
 Procedure: 
 
 Open & sign in to DocuTrack. This should be an icon on your desktop. 
-If you do not have an icon or login credentials, submit a Tech Ticket. 
+If you do not have an icon or login credentials, submit a Tech Ticket
 Open the first ticket in the queue.
 
 
